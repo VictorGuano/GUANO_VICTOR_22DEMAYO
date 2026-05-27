@@ -1,0 +1,84 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+.encabezado {
+  background-color: #1e293b;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.encabezado-contenido h1 {
+  margin-bottom: 10px;
+}
+
+/* Estilo simple para el botón */
+.btn-tema {
+  margin-top: 15px;
+  padding: 8px 15px;
+  background-color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contenido {
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+}
+
+/* Flexbox sencillo para poner las tarjetas en fila */
+.contenedor-tarjetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.tarjeta {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  /* La tarjeta ocupará al menos 300px y crecerá si hay espacio */
+  flex: 1 1 300px; 
+}
+
+/* La tarjeta "Sobre mí" ocupa todo el ancho arriba */
+.tarjeta.completa {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.tarjeta h2 {
+  color: #0056b3;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 5px;
+}
+
+.tarjeta ul {
+  margin-left: 25px;
+}
+
+.tarjeta li {
+  margin-bottom: 8px;
+}
+
+.pie {
+  background-color: #1e293b;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
